@@ -8,22 +8,22 @@ ENV CONVENTIONAL_CHANGELOG_VERSION=9.3.1
 ENV SEMANTIC_RELEASE_VERSION=26.0.2
 
 # renovate: datasource=npm depName=@semantic-release/github
-ENV SEMANTIC_RELEASE_GITHUB_VERSION=12.0.11
+ENV SEMANTIC_RELEASE_GITHUB_VERSION=13.0.0
 
 # renovate: datasource=npm depName=@semantic-release/gitlab
-ENV SEMANTIC_RELEASE_GITLAB_VERSION=13.3.5
+ENV SEMANTIC_RELEASE_GITLAB_VERSION=14.0.0
 
 # renovate: datasource=npm depName=@semantic-release/changelog
-ENV SEMANTIC_RELEASE_CHANGELOG_VERSION=7.0.0
+ENV SEMANTIC_RELEASE_CHANGELOG_VERSION=8.0.0
 
 # renovate: datasource=npm depName=@semantic-release/commit-analyzer
-ENV SEMANTIC_RELEASE_COMMIT_ANALYZER_VERSION=13.0.1
+ENV SEMANTIC_RELEASE_COMMIT_ANALYZER_VERSION=14.0.0
 
 # renovate: datasource=npm depName=@semantic-release/git
-ENV SEMANTIC_RELEASE_GIT_VERSION=11.0.1
+ENV SEMANTIC_RELEASE_GIT_VERSION=12.0.0
 
 # renovate: datasource=npm depName=@semantic-release/exec
-ENV SEMANTIC_RELEASE_EXEC_VERSION=7.1.0
+ENV SEMANTIC_RELEASE_EXEC_VERSION=8.0.0
 
 RUN apk update && \
   apk upgrade && \
