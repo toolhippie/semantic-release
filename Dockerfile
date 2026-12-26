@@ -11,7 +11,7 @@ ENV SEMANTIC_RELEASE_VERSION=26.0.3
 ENV SEMANTIC_RELEASE_GITHUB_VERSION=13.0.2
 
 # renovate: datasource=npm depName=@semantic-release/gitlab
-ENV SEMANTIC_RELEASE_GITLAB_VERSION=14.0.1
+ENV SEMANTIC_RELEASE_GITLAB_VERSION=14.1.1
 
 # renovate: datasource=npm depName=@semantic-release/changelog
 ENV SEMANTIC_RELEASE_CHANGELOG_VERSION=8.0.0
